@@ -142,23 +142,3 @@ pip install pandas numpy seaborn matplotlib jupyter
   maximum environ 24 h. Distribution presque symétrique.
 - Aucune valeur aberrante de durée selon la règle de `1,5 × IQR`.
 
-## 📦 Livrables demandés
-
-- Un rapport PDF (`tp_visualisation_nom.pdf`) contenant, pour chaque question,
-  la réponse, la figure demandée et sa phrase de conclusion.
-- Le code source (notebook `.ipynb` ou script `.py`) qui produit toutes les
-  figures et tous les chiffres du rapport.
-
-## 📏 Règle du TP
-
-Chaque figure doit avoir un titre, des axes nommés avec leur unité, et être
-suivie d'une phrase de conclusion. Les barres partent de zéro. Une figure sans
-commentaire n'est pas comptée comme une réponse.
-
----
-
-<div align="center">
-
-**ENSIAS — Master IA 1re année — Data Science 2026/2027**
-
-</div>
