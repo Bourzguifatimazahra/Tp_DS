@@ -1,4 +1,18 @@
-# TP : Visualisation des données — Attaques informatiques
+<div align="center">
+
+# 📊 TP : Visualisation des données — Attaques informatiques
+
+<img src="https://cdn.simpleicons.org/python/3776AB" width="48" alt="Python" />
+&nbsp;
+<img src="https://cdn.simpleicons.org/jupyter/F37626" width="48" alt="Jupyter" />
+&nbsp;
+<img src="https://cdn.simpleicons.org/pandas/150458" width="48" alt="pandas" />
+&nbsp;
+<img src="https://cdn.simpleicons.org/numpy/013243" width="48" alt="NumPy" />
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/seaborn/seaborn-original.svg" width="48" alt="seaborn" />
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" alt="Matplotlib" />
 
 **Université Mohammed V de Rabat — ENSIAS**
 Filière : Master Intelligence Artificielle (1re année)
@@ -6,7 +20,18 @@ Module : Data Science
 Année universitaire : 2026/2027
 Encadrants : Pr. M. LAZAAR et Mlle K. HASSINI
 
-## Description
+[![Python](https://img.shields.io/badge/Python-3.15-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![numpy](https://img.shields.io/badge/numpy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
+[![seaborn](https://img.shields.io/badge/seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)](https://seaborn.pydata.org/)
+[![matplotlib](https://img.shields.io/badge/matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)](https://matplotlib.org/)
+
+</div>
+
+---
+
+## 📝 Description
 
 Ce dépôt contient le travail pratique sur la visualisation d'un jeu de données
 d'attaques informatiques (`security_attack_dataset.csv`).
@@ -23,23 +48,36 @@ valeurs sont tirées au hasard. Il contient 500 attaques (une par ligne) et
 | `TargetIP` | Adresse IP visée | `56.151.20.145` |
 | `AttackDurationHours` | Durée de l'attaque, en heures | `6.55` |
 
-## Contenu du dépôt
+## 📁 Contenu du dépôt
 
-- `TP_Visualisation_Donnees.ipynb` : notebook Jupyter avec le code, les figures
-  et les commentaires.
-- `security_attack_dataset.csv` : jeu de données brut (500 lignes).
-- `tp_visualisation_ensias.pdf` : énoncé du TP.
-- `README.md` : ce fichier.
+| Fichier | Rôle |
+|---|---|
+| `TP_Visualisation_Donnees.ipynb` | Notebook Jupyter avec le code, les figures et les commentaires |
+| `security_attack_dataset.csv` | Jeu de données brut (500 lignes) |
+| `tp_visualisation_ensias.pdf` | Énoncé du TP |
+| `README.md` | Ce fichier |
 
-## Prérequis
+## 🧰 Technologies utilisées
+
+<div align="center">
+
+| Technologie | Logo | Rôle dans le projet |
+|---|---|---|
+| **Python** | <img src="https://cdn.simpleicons.org/python/3776AB" width="40" alt="Python" /> | Langage de programmation |
+| **Jupyter** | <img src="https://cdn.simpleicons.org/jupyter/F37626" width="40" alt="Jupyter" /> | Exécution du notebook |
+| **pandas** | <img src="https://cdn.simpleicons.org/pandas/150458" width="40" alt="pandas" /> | Lecture et manipulation des données |
+| **NumPy** | <img src="https://cdn.simpleicons.org/numpy/013243" width="40" alt="NumPy" /> | Calcul numérique |
+| **seaborn** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/seaborn/seaborn-original.svg" width="40" alt="seaborn" /> | Graphiques statistiques |
+| **Matplotlib** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40" alt="Matplotlib" /> | Affichage et personnalisation des figures |
+| **Git / GitHub** | <img src="https://cdn.simpleicons.org/github/181717" width="40" alt="GitHub" /> | Versionnement et partage du code |
+
+</div>
+
+## ⚙️ Prérequis
 
 - Python 3 (testé avec Python 3.15)
 - Jupyter Notebook ou JupyterLab
-- Bibliothèques Python :
-  - `pandas`
-  - `numpy`
-  - `seaborn`
-  - `matplotlib`
+- Bibliothèques Python : `pandas`, `numpy`, `seaborn`, `matplotlib`
 
 Installation :
 
@@ -47,7 +85,7 @@ Installation :
 pip install pandas numpy seaborn matplotlib jupyter
 ```
 
-## Utilisation
+## 🚀 Utilisation
 
 1. Ouvrir le notebook :
 
@@ -59,7 +97,7 @@ pip install pandas numpy seaborn matplotlib jupyter
    Le notebook lit le fichier `security_attack_dataset.csv` situé dans le même
    dossier. Les figures s'affichent directement dans le notebook.
 
-## Déroulé du notebook
+## 📈 Déroulé du notebook
 
 1. **Importer les bibliothèques** : `pandas`, `seaborn`, `matplotlib`, `numpy`.
 2. **Charger les données** : lecture du CSV avec `parse_dates=["Timestamp"]` et
@@ -90,7 +128,7 @@ pip install pandas numpy seaborn matplotlib jupyter
 13. **Durées selon le type** : boîtes à moustaches et violons côte à côte,
     puis règle de `1,5 × IQR` pour détecter les valeurs aberrantes.
 
-## Principaux résultats
+## 🔎 Principaux résultats
 
 - 500 attaques, 5 colonnes, aucune valeur manquante ni doublon.
 - Tous les types sont proches en nombre : le Phishing est le plus fréquent
@@ -104,15 +142,23 @@ pip install pandas numpy seaborn matplotlib jupyter
   maximum environ 24 h. Distribution presque symétrique.
 - Aucune valeur aberrante de durée selon la règle de `1,5 × IQR`.
 
-## Livrables demandés
+## 📦 Livrables demandés
 
 - Un rapport PDF (`tp_visualisation_nom.pdf`) contenant, pour chaque question,
   la réponse, la figure demandée et sa phrase de conclusion.
 - Le code source (notebook `.ipynb` ou script `.py`) qui produit toutes les
   figures et tous les chiffres du rapport.
 
-## Règle du TP
+## 📏 Règle du TP
 
 Chaque figure doit avoir un titre, des axes nommés avec leur unité, et être
 suivie d'une phrase de conclusion. Les barres partent de zéro. Une figure sans
 commentaire n'est pas comptée comme une réponse.
+
+---
+
+<div align="center">
+
+**ENSIAS — Master IA 1re année — Data Science 2026/2027**
+
+</div>
